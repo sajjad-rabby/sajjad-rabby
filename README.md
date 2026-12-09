@@ -158,18 +158,18 @@ Two design rules run through it:
 
 ## On Upwork
 
-**Top-Rated · 100% Job Success · $10K+ earned · 47 jobs · 324 hours** · $20/hr
+**Top-Rated · 100% Job Success · $10K+ earned · 47 jobs · 324 hours**
 
 *AI Project Manager & Full-Stack Digital Marketer · n8n, Meta Ads*
 
 **Services**
 
-| | |
+| Service | What it covers |
 |---|---|
-| **VA Weekly Ops** | $70 | Ongoing virtual-assistant operations |
-| **CRM Setup & Lead Pipeline** | $150 | CRM structure, capture, scoring, follow-up |
-| **PM System Setup** | $100 | Scope, schedule, budget, vendor, handover |
-| **STR Ops Setup** | $100 | Short-term-rental turnover and guest workflows |
+| **VA Weekly Ops** | Ongoing virtual-assistant operations |
+| **CRM Setup & Lead Pipeline** | CRM structure, capture, scoring, follow-up |
+| **PM System Setup** | Scope, schedule, budget, vendor, handover |
+| **STR Ops Setup** | Short-term-rental turnover and guest workflows |
 
 **Portfolio**
 
@@ -249,6 +249,7 @@ Specialist** — ICT Division, Government of the People's Republic of Bangladesh
 | **Book a call** | [cal.com/sajjad-rabby/30min](https://cal.com/sajjad-rabby/30min) |
 | **LinkedIn** | [linkedin.com/in/sajjad-rabby](https://linkedin.com/in/sajjad-rabby) |
 | **Symcora** | [symcora.com](https://symcora.com) |
+| **ORCID** | [0009-0006-4410-8728](https://orcid.org/0009-0006-4410-8728) |
 | **Email** | sajjad.sunyaad@gmail.com |
 
 Open to freelance and contract engagements — project delivery, paid media,
