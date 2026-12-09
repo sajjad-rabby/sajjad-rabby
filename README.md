@@ -158,7 +158,7 @@ Two design rules run through it:
 
 ## On Upwork
 
-**Top-Rated · 100% Job Success · $10K+ earned · 47 jobs · 324 hours**
+**Top-Rated · 100% Job Success**
 
 *AI Project Manager & Full-Stack Digital Marketer · n8n, Meta Ads*
 
