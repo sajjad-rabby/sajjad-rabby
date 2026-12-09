@@ -1,124 +1,260 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1E3A,50:1E4FD8,100:06B6D4&height=200&section=header&text=Sajjad%20Rabby&fontSize=56&fontColor=ffffff" width="100%" alt="Sajjad Rabby — AI Systems Architect" />
-</div>
+# Sajjad Rabby
 
-<div align="center">
-  <a href="https://github.com/sajjad-rabby">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=720&lines=AI+Systems+Architect;Project+%26+Operations+Lead;Stdlib-first+Python+for+production+LLM+systems;Governance+%C2%B7+Drift+monitoring+%C2%B7+Agent+guardrails+%C2%B7+RAG" alt="AI Systems Architect · Project & Operations Lead" />
-  </a>
-</div>
+**Project Manager · Full-Stack Digital Marketer · AI-Enabled Operations**
 
-I build production Python systems for the parts of AI that break under real
-load: model governance, drift monitoring, agent safety, and retrieval. I care
-about software that a colleague can run at 2am without a phone call - which
-usually means **zero mandatory dependencies** and **tests that run offline**.
+I run paid media and the delivery operations behind it — for US, Australian and
+international clients. Campaigns, pipelines, SOPs, dashboards, and the AI tools
+that make them repeatable.
+
+[![Upwork](https://img.shields.io/badge/Upwork-100%25%20Job%20Success-14a800)](https://www.upwork.com/freelancers/~01d092d55af1b346a9)
+[![Availability](https://img.shields.io/badge/availability-open%20for%20contract-4B8BBE.svg)](#contact)
+[![Symcora](https://img.shields.io/badge/Symcora-initiative%20I%20lead-7C5CFF.svg)](https://symcora.com/)
 
 ---
 
-## Featured work
+## The short version
 
-Five complete, MIT-licensed Python libraries. Every one is stdlib-only at
-runtime, fully type-hinted, documented, and ships with an offline test suite.
+Most agencies sell you either traffic or process. I do both, and I am
+accountable for what happens after the sale lands.
 
-| Project | What it does | Tests |
+| | What that means in practice |
+|---|---|
+| **Paid media** | Meta Ads and Google Ads run on a blended P&L, not platform-level vanity numbers. Budget pacing, creative fatigue and channel mix are reviewed weekly, not at month end. |
+| **Delivery operations** | Intake → scope → vendor dispatch → execution → closeout, with the SLA evidence to back it. Work orders, turnovers, client requests and renewals tracked in one view. |
+| **AI-enabled systems** | n8n, Make, CRM workflows and AI agents wired into the actual process — with an audit trail, because a system nobody can explain is a system nobody can trust. |
+| **The tools** | The recurring problems get solved with code, not with another spreadsheet. Two of them are public below. |
+
+---
+
+## Selected results
+
+| | | |
 |---|---|---|
-| **[enterprise-llm-gateway](https://github.com/sajjad-rabby/enterprise-llm-gateway)** | One OpenAI-compatible API in front of many model providers, with response caching, strategy-driven routing, automatic failover, and an auditable spend ledger. | **145** passing |
-| **[ai-governance-kit](https://github.com/sajjad-rabby/ai-governance-kit)** | AI governance workflow in one CLI: model cards, risk registers, EU AI Act classification, 21 CFR Part 11 / ALCOA+ checklists, and a hash-chained audit log. | **180** passing |
-| **[drift-sentinel](https://github.com/sajjad-rabby/drift-sentinel)** | Production drift and LLM monitoring: PSI / KS / JS distance statistics, threshold alerting, Prometheus metrics export, and JSON + Markdown reports. | **178** passing |
-| **[agent-guardrails](https://github.com/sajjad-rabby/agent-guardrails)** | Safety layer for tool-calling LLM agents: policy rules, human-in-the-loop approvals, tool/spend/time budgets, and a tamper-evident audit log. | **179** passing |
-| **[rag-foundry](https://github.com/sajjad-rabby/rag-foundry)** | Modular retrieval-augmented generation pipeline: chunking, embedding, indexing, retrieval, grounded generation, and retrieval evaluation. | **101** passing |
+| **$500K+** | combined Meta & Google Ads spend managed | **2.54x** | blended ROAS on an £18.6K skincare campaign |
+| **436** | Google Ads conversions | **$2.22** | reported cost per conversion |
+| **25%** | faster response-to-resolution | **20+** | concurrent work orders, zero missed SLAs |
+| **30%** | fewer process errors after SOP rollout | **20%** | faster new-hire onboarding |
+| **100%** | on-time delivery, two years running | **8** | remote team built and led |
 
-**783 tests passing. Zero skipped. Zero runtime dependencies.**
+---
 
-Also: **[vet-checkin](https://github.com/sajjad-rabby/vet-checkin)** - a
-multi-tenant veterinary clinic app on Next.js 15 / React 19 / TypeScript with
-a typed Supabase data layer.
+## Track record
+
+### NEXFIX PRO · United States · Remote
+**Project & Operations Lead — US Service Delivery** · *Nov 2025 → Present*
+
+- Led end-to-end service projects for US facility-maintenance accounts:
+  client intake, scope, vendor dispatch, scheduling, execution, closeout.
+  **Reduced average response-to-resolution time by 25%.**
+- Ran the CRM work-order pipeline — contractor schedules, scope verification,
+  completion tracking — across **20+ concurrent work orders with zero missed
+  SLA deadlines.**
+- Coordinated vendor onboarding and proposal preparation across **5+
+  maintenance categories**: electrical, HVAC, plumbing, general facilities.
+- Built KPI dashboards for project timelines, budgets and service performance,
+  strengthening stakeholder visibility and delivery control.
+- Coordinated short-term rental turnover projects and guest communication
+  workflows, supporting **5-star performance** across active listings.
+
+*ServiceChannel · Asana · HubSpot · Guesty · Slack · Google Workspace*
+
+### My Health Food Shop · Australia · Remote
+**E-commerce Project & Digital Marketing Lead** · *Aug 2023 → Oct 2025*
+
+- Led **30+ e-commerce, marketing and operational projects**, maintaining
+  **100% on-time delivery across a two-year engagement.**
+- Designed and rolled out company-wide SOPs that **reduced process errors by
+  30%** and **shortened new-hire onboarding by 20%** — a scalable operating
+  model, not a set of documents.
+- Built and led a **remote cross-functional team of 8** across customer
+  service, marketing and fulfilment: OKRs, sprint cycles, clear ownership,
+  performance reviews.
+- Managed vendor relationships, procurement negotiations and supplier
+  communications against operational continuity and growth targets.
+- Produced weekly executive dashboards on revenue, order fulfilment and team
+  KPIs, giving leadership visibility without a status meeting.
+- Ran digital campaigns end to end — campaign calendars, creative briefs,
+  channel execution, CRM and email touchpoints, performance monitoring.
+
+*ClickUp · Notion · Zoho CRM · Klaviyo · Shopify · WordPress · Google Workspace*
+
+### DCS EDUCARE · Dhaka, Bangladesh
+**Project & Operations Manager** · *Jun 2021 → Jul 2023*
+
+- Led strategic projects with **10+ international universities** — stakeholder
+  negotiation and MoU agreements.
+- Delivered **20+ workshops and events for 200+ attendees**, managing
+  schedules, vendors, budgets and stakeholder communications.
+- Led a **12-person team**: task allocation, delivery priorities,
+  performance reviews, staff development.
+- Served as primary institutional liaison for international delegations and
+  academic exchange initiatives.
+- Managed departmental **P&L administration** and monthly financial,
+  compliance and performance reporting.
+
+**Client Success & CRM Operations Consultant** · *Nov 2017 → May 2021*
+
+- Managed client-success programmes and account health reviews using
+  structured follow-up and escalation processes to support retention.
+- Used CRM analytics to track client lifecycle milestones across enquiry,
+  enrolment, onboarding and retention funnels.
+- Built B2B relationships with international education partners.
+
+---
+
+## Tools I build
+
+Two flagships, built because the recurring client problem deserved better than
+a spreadsheet. Both are stdlib-only, fully tested, and run offline.
+
+### [`admetrics`](https://github.com/sajjad-rabby/admetrics)
+**Blended paid-media analytics for Meta and Google Ads exports.**
+
+Reads the raw platform CSVs and produces the numbers a client actually asks
+for: blended ROAS, blended CPA, CAC, channel mix, spend concentration, budget
+pacing and creative fatigue. Emits a Markdown report and a self-contained
+HTML dashboard.
+
+The rule that runs through it: **a metric that cannot be computed is reported
+as `n/a`, never as zero.** If one platform did not export revenue, blended
+ROAS is withheld with a note explaining why. A blended number built from half
+the revenue is not blended — it is partial, and it is how agencies end up
+defending a ROAS they cannot reproduce.
+
+*Python · stdlib only · 57 tests · CI on 3.9–3.13*
+
+### [`leadpipe`](https://github.com/sajjad-rabby/leadpipe)
+**A client delivery pipeline you can audit.**
+
+Takes a lead list, deduplicates it, scores each lead on explainable evidence,
+resolves follow-up sequences against what each lead can actually receive,
+plans CRM writes for review before anything is written, and records every step
+in a hash-chained audit log.
+
+Two design rules run through it:
+
+- **A lead that cannot be worked is reported as excluded, with the reason.**
+  Never as a low score averaged into a high average.
+- **The tool produces a plan. A human approves it. Then it runs.**
+
+*Python · stdlib only · 124 tests · CI on 3.9–3.13*
+
+---
+
+## Everything else
+
+| Repository | What it is |
+|---|---|
+| [`xeloxy-google-maps-data-scrapper`](https://github.com/sajjad-rabby/xeloxy-google-maps-data-scrapper) | Chrome extension that turns a Google Maps search into a clean lead list — business cards, full place details, and email addresses found on the business website. Exports CSV and XLSX. |
+| [`vet-checkin`](https://github.com/sajjad-rabby/vet-checkin) | Multi-tenant veterinary clinic check-in app. Next.js 15, React 19, TypeScript, Tailwind, shadcn/ui, Supabase, typed database layer. |
+| [`ayucare`](https://github.com/sajjad-rabby/ayucare) | Educational health and Ayurveda reference app built with Flutter — condition library, herb and product catalogues, research notes, on-device reminders. **Live on Google Play.** |
+| [`ai-governance-kit`](https://github.com/sajjad-rabby/ai-governance-kit) | Stdlib-only AI governance toolkit: model cards, risk registers, EU AI Act classification, compliance checklists, hash-chained audit logs. |
+| [`agent-guardrails`](https://github.com/sajjad-rabby/agent-guardrails) | Policy, approval, budget and audit guardrails for LLM agents. |
+| [`drift-sentinel`](https://github.com/sajjad-rabby/drift-sentinel) | Production drift and LLM monitoring: PSI, KS, JS distance, alerting, Prometheus export. |
+| [`enterprise-llm-gateway`](https://github.com/sajjad-rabby/enterprise-llm-gateway) | Dependency-free multi-provider LLM gateway with caching, strategy-driven routing and an auditable spend ledger. |
+| [`rag-foundry`](https://github.com/sajjad-rabby/rag-foundry) | Modular RAG pipeline: chunking, embedding, indexing, retrieval, generation and evaluation. |
+
+---
+
+## On Upwork
+
+**Top-Rated · 100% Job Success · $10K+ earned · 47 jobs · 324 hours** · $20/hr
+
+*AI Project Manager & Full-Stack Digital Marketer · n8n, Meta Ads*
+
+**Services**
+
+| | |
+|---|---|
+| **VA Weekly Ops** | $70 | Ongoing virtual-assistant operations |
+| **CRM Setup & Lead Pipeline** | $150 | CRM structure, capture, scoring, follow-up |
+| **PM System Setup** | $100 | Scope, schedule, budget, vendor, handover |
+| **STR Ops Setup** | $100 | Short-term-rental turnover and guest workflows |
+
+**Portfolio**
+
+- **CRM Automation & Lead Follow-Up** — 8+ hours of admin saved every week.
+- **AI Prospecting Automation** — 137 qualified opportunities across 15 runs,
+  zero failed runs.
+- **E-commerce Ops & Delivery** — 50+ Shopify and WordPress projects delivered.
+
+→ [See the profile on Upwork](https://www.upwork.com/freelancers/~01d092d55af1b346a9)
+
+---
+
+## Symcora
+
+[symcora.com](https://symcora.com) is **an initiative I lead** — bringing
+together a group of specialists across multiple niches around one problem:
+*how do you actually run AI in a small business without it becoming a second
+job?*
+
+The framework it is built on is the **Agent Sprawl Index** — a way to see
+where automation has fragmented across a business, and where consolidating it
+pays for itself. The work maps directly onto the delivery side of my career:
+service operations, CRM pipelines, e-commerce, support.
+
+Case studies from the initiative:
+
+- **137 qualified opportunities across 15 runs, zero failed runs.**
+- **10+ hours of admin saved per week** on a live operations account.
+- **30% fewer process errors** after the SOP and automation rollout.
+- **4.9 guest rating with zero missed turnovers** across a managed
+  short-term-rental portfolio.
+
+Symcora is a small, focused group of people working on this together — not a
+corporation with a support desk.
 
 ---
 
 ## Stack
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js 15](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React 19](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-![Tests](https://img.shields.io/badge/tests-783_passing-2EA043?style=for-the-badge)
-![Runtime dependencies](https://img.shields.io/badge/runtime_dependencies-0-2EA043?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-2EA043?style=for-the-badge)
-
-</div>
+| | |
+|---|---|
+| **Delivery** | Asana, ClickUp, Monday.com, Notion, Trello, SOP development, OKRs, sprint cycles |
+| **Paid media** | Meta Ads Manager, Google Ads, Google Analytics, funnels, landing pages, Klaviyo, content and email |
+| **CRM & automation** | HubSpot, Zoho CRM, GoHighLevel, Salesforce, n8n, Make, Zapier, AI agents |
+| **Commerce & web** | Shopify, WordPress, WooCommerce, Retail Express, Next.js, React, TypeScript, Flutter |
+| **Reporting** | KPI dashboards, Excel, Google Sheets, Google Workspace, ServiceChannel, Guesty |
+| **Code** | Python (stdlib-first), JavaScript, SQL, Bash, Git, REST APIs, Chrome extensions |
 
 ---
 
-## What I build
+## Credentials
 
-```mermaid
-flowchart LR
-    A[LLM applications] --> B[Retrieval]
-    A --> C[Agents]
-    A --> D[Governance]
-    B --> E[drift-sentinel]
-    C --> F[agent-guardrails]
-    D --> G[ai-governance-kit]
-    A --> H[enterprise-llm-gateway]
-```
+**BBA, Finance & Banking** — Kuala Lumpur University of Science and Technology,
+2013–2016
 
-- **Reliability** - caching, retries, failover, timeouts, and budgets that
-  actually stop runaway spend.
-- **Observability** - drift metrics, Prometheus endpoints, and audit trails
-  that are tamper-evident rather than merely present.
-- **Compliance** - EU AI Act risk triage, NIST AI RMF risk registers, and
-  21 CFR Part 11 style audit chains.
-- **Security** - allow/deny policy, human approval for sensitive actions, and
-  schema validation on every tool call.
+**Certifications** — Google Ads Display (2026) · IBM Generative AI:
+Introduction and Applications (2024) · Marketing Funnel Essentials (2024) ·
+Google Project Management Certificate (2023) · QuickBooks Online
+Certified ProAdvisor (2022) · Cisco Programming Essentials in Python (2020) ·
+Google Analytics Individual Qualification (2016) · MIT *Banking as if Society
+Mattered* (2016)
 
----
+**Languages** — English (full professional) · Bangla (native) · Hindi (full
+professional) · Urdu (working)
 
-## Engineering principles
-
-**No mandatory dependencies.** Standard library only at runtime. A Python tool
-that needs `pip install` before it can say hello is a tool that fails on the
-machines where you need it most.
-
-**Offline by default.** The whole test suite runs with no network and no
-credentials. That makes it fast, deterministic, and safe in a locked-down
-environment.
-
-**Typed and documented.** Every public function carries type hints and a
-docstring. `pyproject.toml`, MIT licence, and a README with a real architecture
-diagram come with every project, not as an afterthought.
-
-**Explain the numbers.** Monitoring tools are only useful if a human can read
-the output and know what to do next. Reports are Markdown first, JSON second.
-
-**Fail loudly, fail usefully.** Errors carry the context needed to act on them,
-and the audit log records what was attempted - not just what succeeded.
-
----
-
-## Current focus
-
-- AI systems architecture and operational reliability for production LLM workloads
-- Project and operations leadership
-- Building evaluation and governance into AI delivery pipelines early, not at audit time
+**Certified Freelance / Remote Project Manager & Digital Marketing Ops
+Specialist** — ICT Division, Government of the People's Republic of Bangladesh.
+[Verification](https://www.freelancers.gov.bd/verify)
 
 ---
 
 ## Contact
 
-<div align="center">
+| | |
+|---|---|
+| **Upwork** | [sajjad-rabby](https://www.upwork.com/freelancers/~01d092d55af1b346a9) |
+| **Book a call** | [cal.com/sajjad-rabby/30min](https://cal.com/sajjad-rabby/30min) |
+| **LinkedIn** | [linkedin.com/in/sajjad-rabby](https://linkedin.com/in/sajjad-rabby) |
+| **Symcora** | [symcora.com](https://symcora.com) |
+| **Email** | sajjad.sunyaad@gmail.com |
 
-[![Email](https://img.shields.io/badge/Email-sajjad.sunyaad%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sajjad.sunyaad@gmail.com)
-[![Website](https://img.shields.io/badge/Website-symcora.com-1E4FD8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://symcora.com/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--4410--8728-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-4410-8728)
+Open to freelance and contract engagements — project delivery, paid media,
+CRM and operations automation, and the tooling behind them.
 
-</div>
+---
 
-Open to new roles in AI systems architecture and LLM engineering.
-
-*Every project above is MIT licensed and maintained by me - pull requests and
-issues are welcome.*
+*This profile is a portfolio. Every repository linked above is real, public
+and tested — open any of them and read the code.*
