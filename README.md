@@ -22,7 +22,7 @@ accountable for what happens after the sale lands.
 | **Paid media** | Meta Ads and Google Ads run on a blended P&L, not platform-level vanity numbers. Budget pacing, creative fatigue and channel mix are reviewed weekly, not at month end. |
 | **Delivery operations** | Intake → scope → vendor dispatch → execution → closeout, with the SLA evidence to back it. Work orders, turnovers, client requests and renewals tracked in one view. |
 | **AI-enabled systems** | n8n, Make, CRM workflows and AI agents wired into the actual process — with an audit trail, because a system nobody can explain is a system nobody can trust. |
-| **The tools** | The recurring problems get solved with code, not with another spreadsheet. Two of them are public below. |
+| **The tools** | The recurring problems get solved with code, not with another spreadsheet. Three of them are public below. |
 
 ---
 
@@ -104,8 +104,9 @@ accountable for what happens after the sale lands.
 
 ## Tools I build
 
-Two flagships, built because the recurring client problem deserved better than
-a spreadsheet. Both are stdlib-only, fully tested, and run offline.
+Three flagships, built because the recurring client problem deserved better than
+a spreadsheet. All three use only their language's standard library, are fully
+tested, and run offline.
 
 ### [`admetrics`](https://github.com/sajjad-rabby/admetrics)
 **Blended paid-media analytics for Meta and Google Ads exports.**
@@ -138,6 +139,21 @@ Two design rules run through it:
 - **The tool produces a plan. A human approves it. Then it runs.**
 
 *Python · stdlib only · 124 tests · CI on 3.9–3.13*
+
+### [`opsmith`](https://github.com/sajjad-rabby/opsmith)
+**Four command-line tools for the work between the brief and the invoice.**
+
+`briefsmith` turns a client brief into a delivery-plan skeleton. `utmforge`
+audits campaign tracking parameters. `slacheck` checks tickets against response
+and resolution targets. `landinglint` preflights a landing page before it
+ships. One archive per platform — unpack it and run it. No runtime to install,
+no account, no network, no dependency to audit.
+
+The rule that runs through all four: **they never invent a verdict.** An
+unanswered ticket is reported as `open` — not as a breach, and not as a pass.
+A missing number is `n/a`, never `0`.
+
+*Rust · standard library only, zero third-party crates · 99 tests · clippy clean under `-D warnings` · [v1.0.0 release](https://github.com/sajjad-rabby/opsmith/releases/tag/v1.0.0) with Windows, Linux and macOS binaries*
 
 ---
 
@@ -216,7 +232,7 @@ corporation with a support desk.
 | **CRM & automation** | HubSpot, Zoho CRM, GoHighLevel, Salesforce, n8n, Make, Zapier, AI agents |
 | **Commerce & web** | Shopify, WordPress, WooCommerce, Retail Express, Next.js, React, TypeScript, Flutter |
 | **Reporting** | KPI dashboards, Excel, Google Sheets, Google Workspace, ServiceChannel, Guesty |
-| **Code** | Python (stdlib-first), JavaScript, SQL, Bash, Git, REST APIs, Chrome extensions |
+| **Code** | Python (stdlib-first), Rust (std-only), JavaScript, SQL, Bash, Git, REST APIs, Chrome extensions |
 
 ---
 
