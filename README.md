@@ -143,7 +143,7 @@ What is actually hard about it, and what I wrote:
 Everything the person owns — conversations, projects, board, memory, skills,
 settings — stays on their machine.
 
-*Rust · 21 crates · 1,345 passing tests · MIT · [v0.1.1 Windows release](https://github.com/sajjad-rabby/xeloxy-agent-app/releases) with a signed-off installer test suite*
+*Rust · 21 crates · 1,351 passing tests · MIT · [v0.1.1 stable release](https://github.com/sajjad-rabby/xeloxy-agent-app/releases/tag/v0.1.1) and [0.1.2-beta.2 tester build](https://github.com/sajjad-rabby/xeloxy-agent-app/releases/tag/v0.1.2-beta.2) with a signed-off installer test suite*
 
 ### [`admetrics`](https://github.com/sajjad-rabby/admetrics)
 **Blended paid-media analytics for Meta and Google Ads exports.**
