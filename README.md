@@ -1,14 +1,22 @@
 # Sajjad Rabby
 
-**Project Manager · Full-Stack Digital Marketer · AI-Enabled Operations**
+**Project Manager · Full-Stack Digital Marketer · AI-Enabled Operations · Rust Engineer**
 
 I run paid media and the delivery operations behind it — for US, Australian and
 international clients. Campaigns, pipelines, SOPs, dashboards, and the AI tools
 that make them repeatable.
 
+The tool I am proudest of is [**XELOXY**](https://github.com/sajjad-rabby/xeloxy-agent-app)
+— the world's first dual-engine based agent app. One Rust desktop application
+for Windows, two agent engines behind one interface, one identity, everything
+on the person's own machine.
+
 [![Upwork](https://img.shields.io/badge/Upwork-100%25%20Job%20Success-14a800)](https://www.upwork.com/freelancers/~01d092d55af1b346a9)
 [![Availability](https://img.shields.io/badge/availability-open%20for%20contract-4B8BBE.svg)](#contact)
 [![Symcora](https://img.shields.io/badge/Symcora-initiative%20I%20lead-7C5CFF.svg)](https://symcora.com/)
+[![XELOXY](https://img.shields.io/badge/XELOXY-dual--engine%20agent%20app-7C3AED)](https://github.com/sajjad-rabby/xeloxy-agent-app)
+[![Rust](https://img.shields.io/badge/Rust-1.100.1-f74c00.svg)](https://github.com/sajjad-rabby/xeloxy-agent-app)
+[![Release](https://img.shields.io/badge/release-v0.1.1-blue)](https://github.com/sajjad-rabby/xeloxy-agent-app/releases)
 
 ---
 
@@ -22,7 +30,7 @@ accountable for what happens after the sale lands.
 | **Paid media** | Meta Ads and Google Ads run on a blended P&L, not platform-level vanity numbers. Budget pacing, creative fatigue and channel mix are reviewed weekly, not at month end. |
 | **Delivery operations** | Intake → scope → vendor dispatch → execution → closeout, with the SLA evidence to back it. Work orders, turnovers, client requests and renewals tracked in one view. |
 | **AI-enabled systems** | n8n, Make, CRM workflows and AI agents wired into the actual process — with an audit trail, because a system nobody can explain is a system nobody can trust. |
-| **The tools** | The recurring problems get solved with code, not with another spreadsheet. Three of them are public below. |
+| **The tools** | The recurring problems get solved with code, not with another spreadsheet. Four of them are public below, led by XELOXY. |
 
 ---
 
@@ -104,9 +112,38 @@ accountable for what happens after the sale lands.
 
 ## Tools I build
 
-Three flagships, built because the recurring client problem deserved better than
-a spreadsheet. All three use only their language's standard library, are fully
-tested, and run offline.
+Four flagships, built because the recurring problem deserved better than a
+spreadsheet. Every one is fully tested, runs offline, and ships under MIT.
+
+### [`xeloxy-agent-app`](https://github.com/sajjad-rabby/xeloxy-agent-app)
+**The world's first dual-engine based agent app — one desktop application, two
+agent engines, one identity. Rust for Windows.**
+
+A local-first agent workbench. The desktop shell, the local API, the memory,
+the task board, the permission model and the credential vault are all Rust.
+Two engines sit behind one interface — **OpenCode V2** as a supervised sidecar
+and **Rig** in-process — and the router chooses per task, on capability fit,
+health, latency and cost tier. Both answer as XELOXY: one system prompt, one
+permission model, one approval gate, one audit log, one vault.
+
+What is actually hard about it, and what I wrote:
+
+- **A native computer takeover, from scratch.** A Rust helper captures the
+  screen, crops and zooms exactly what the model asked for, and performs the
+  mouse and keyboard actions — no screen-recording library, no automation
+  framework. One helper per lease, released only after the child's termination
+  is *confirmed*.
+- **A credential vault** that keeps provider keys in the Windows Credential
+  Manager — never in a config file, never in the browser.
+- **A holographic avatar** driven by the voice engine's viseme frames on the
+  audio clock, governed by a real VRAM budget rather than a guess.
+- **A router that fails over** on `401`, `402`, `408`, `425`, `429` and any
+  `5xx`, and records which engine actually answered.
+
+Everything the person owns — conversations, projects, board, memory, skills,
+settings — stays on their machine.
+
+*Rust · 21 crates · 1,345 passing tests · MIT · [v0.1.1 Windows release](https://github.com/sajjad-rabby/xeloxy-agent-app/releases) with a signed-off installer test suite*
 
 ### [`admetrics`](https://github.com/sajjad-rabby/admetrics)
 **Blended paid-media analytics for Meta and Google Ads exports.**
@@ -232,7 +269,7 @@ corporation with a support desk.
 | **CRM & automation** | HubSpot, Zoho CRM, GoHighLevel, Salesforce, n8n, Make, Zapier, AI agents |
 | **Commerce & web** | Shopify, WordPress, WooCommerce, Retail Express, Next.js, React, TypeScript, Flutter |
 | **Reporting** | KPI dashboards, Excel, Google Sheets, Google Workspace, ServiceChannel, Guesty |
-| **Code** | Python (stdlib-first), Rust (std-only), JavaScript, SQL, Bash, Git, REST APIs, Chrome extensions |
+| **Code** | Rust (Rust 2021, Tauri 2, Windows APIs, NSIS packaging, zero-dependency CLIs), Python (stdlib-first), JavaScript, TypeScript, SQL, Bash, Git, REST APIs, Chrome extensions |
 
 ---
 
