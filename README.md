@@ -301,7 +301,6 @@ Specialist** - ICT Division, Government of the People's Republic of Bangladesh.
 | | |
 |---|---|
 | **Upwork** | [sajjad-rabby](https://www.upwork.com/freelancers/~01d092d55af1b346a9) |
-
 | **LinkedIn** | [linkedin.com/in/sajjad-rabby](https://linkedin.com/in/sajjad-rabby) |
 | **Symcora (portfolio project)** | [symcora.com](https://symcora.com) |
 | **ORCID** | [0009-0006-4410-8728](https://orcid.org/0009-0006-4410-8728) |
