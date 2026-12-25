@@ -218,7 +218,7 @@ A missing number is `n/a`, never `0`.
 
 **Services**
 
-| Service | What it covers |
+| Skill area | What it covers |
 |---|---|
 | **VA Weekly Ops** | Ongoing virtual-assistant operations |
 | **CRM Setup & Lead Pipeline** | CRM structure, capture, scoring, follow-up |
