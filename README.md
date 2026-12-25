@@ -12,8 +12,8 @@ for Windows, two agent engines behind one interface, one identity, everything
 on the person's own machine.
 
 [![Upwork](https://img.shields.io/badge/Upwork-100%25%20Job%20Success-14a800)](https://www.upwork.com/freelancers/~01d092d55af1b346a9)
-[![Availability](https://img.shields.io/badge/availability-open%20for%20contract-4B8BBE.svg)](#contact)
-[![Symcora](https://img.shields.io/badge/Symcora-initiative%20I%20lead-7C5CFF.svg)](https://symcora.com/)
+[![Availability](https://img.shields.io/badge/availability-open%20to%20remote%20jobs-4B8BBE.svg)](#contact)
+[![Symcora](https://img.shields.io/badge/Symcora-portfolio%20project-7C5CFF.svg)](https://symcora.com/)
 [![XELOXY](https://img.shields.io/badge/XELOXY-dual--engine%20agent%20app-7C3AED)](https://github.com/sajjad-rabby/xeloxy-agent-app)
 [![Rust](https://img.shields.io/badge/Rust-1.100.1-f74c00.svg)](https://github.com/sajjad-rabby/xeloxy-agent-app)
 [![Release](https://img.shields.io/badge/release-v0.1.1-blue)](https://github.com/sajjad-rabby/xeloxy-agent-app/releases)
