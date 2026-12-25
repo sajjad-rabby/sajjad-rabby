@@ -22,7 +22,7 @@ on the person's own machine.
 
 ## The short version
 
-Most agencies sell you either traffic or process. I do both, and I am
+I combine traffic and process, and I am
 accountable for what happens after the sale lands.
 
 | | What that means in practice |
@@ -210,7 +210,7 @@ A missing number is `n/a`, never `0`.
 
 ---
 
-## On Upwork
+## Core Skills
 
 **100% Job Success**
 
@@ -307,7 +307,7 @@ Specialist** - ICT Division, Government of the People's Republic of Bangladesh.
 | **ORCID** | [0009-0006-4410-8728](https://orcid.org/0009-0006-4410-8728) |
 | **Email** | sajjad.sunyaad@gmail.com |
 
-Open to freelance and contract engagements - project delivery, paid media,
+Open to remote job opportunities - project delivery, paid media,
 property and short-term rental marketing operations, CRM and operations
 automation, and the tooling behind them.
 
