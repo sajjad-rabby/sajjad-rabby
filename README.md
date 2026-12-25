@@ -1,6 +1,6 @@
 # Sajjad Rabby
 
-**Project Manager & Full-Stack Digital Marketer | Project & Marketing Ops Lead at Nexfix Pro | Meta/Google Ads, CRM automation, n8n/AI workflows**
+**Project Manager & Full-Stack Digital Marketer | Portfolio for remote job opportunities | Project & Marketing Ops Lead at Nexfix Pro | Meta/Google Ads, CRM automation, n8n/AI workflows**
 
 Project Manager & Full-Stack Digital Marketer | Project & Marketing Ops Lead at Nexfix Pro (US property management & short-term rentals, Airbnb co-hosting, direct bookings) | Meta/Google Ads, CRM automation, n8n/AI workflows | $500K+ ad spend, 100% Job Success.
 
