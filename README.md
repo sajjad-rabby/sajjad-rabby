@@ -238,7 +238,7 @@ A missing number is `n/a`, never `0`.
 
 ## Symcora
 
-[symcora.com](https://symcora.com) is **an initiative I lead** - bringing
+[symcora.com](https://symcora.com) is **a portfolio project/initiative I lead that demonstrates my skills in AI automation, ads, lead generation, and CRM systems** - bringing
 together a group of specialists across multiple niches around one problem:
 *how do you actually run AI in a small business without it becoming a second
 job?*
